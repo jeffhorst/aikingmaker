@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "kingmaker-vtt": {
+      "command": "python",
+      "args": [
+        "C:/Users/horst/Documents/aikingmaker/vtt_mcp.py"
+      ],
+      "env": {
+        "VTT_ROOT": "C:/Users/horst/Documents/vtt",
+        "VTT_CAMPAIGN": "Kingmaker",
+        "KINGMAKER_PDF_DIR": "G:/My Drive/Gaming/Pathfinder/Adventure Paths/PF31-36 KingMaker"
+      }
+    }
+  }
+}

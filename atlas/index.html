@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kingmaker · Greenbelt Atlas</title><link rel="stylesheet" href="atlas.css"><script src="atlas.js" defer></script></head>
+<body>
+<header><svg width="42" height="46" viewBox="0 0 42 46" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6L21 2L39 6V23Q37 35 21 43Q5 35 3 23Z M10 14L16 19L21 10L26 19L32 14L29 25H13ZM14 29H28"/></svg><div><b>KINGMAKER</b><small>Campaign companion</small></div><nav aria-label="Campaign views"><button id="atlasTab" aria-pressed="true" aria-controls="atlasView">Atlas</button><button id="questTab" aria-pressed="false" aria-controls="questView">Quests</button></nav><div id="when"></div><span id="sync" role="status">Connecting…</span></header>
+<main id="atlasView">
+<section aria-label="Greenbelt map">
+<svg id="map" aria-label="Interactive hex map"><defs>
+<pattern id="grid" patternUnits="userSpaceOnUse" width="173.20508" height="300"><path d="M0 100L86.60254 50L173.20508 100V200L86.60254 250L0 200V100M86.60254 50V0M86.60254 250V300" fill="none" stroke="#876237" stroke-opacity=".22" stroke-width="1.6"/></pattern>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".48" numOctaves="3" stitchTiles="stitch"/></filter>
+<linearGradient id="land" x2=".5" y2="1"><stop stop-color="#f3dfad"/><stop offset="1" stop-color="#be9b64"/></linearGradient>
+<linearGradient id="woods" x2=".6" y2="1"><stop stop-color="#bdd5a1"/><stop offset="1" stop-color="#75a38a"/></linearGradient>
+<path id="hex" d="M0 -100L86.60254 -50V50L0 100L-86.60254 50V-50Z"/>
+</defs><g id="world"></g><rect width="100%" height="100%" filter="url(#grain)" opacity=".17" pointer-events="none"/></svg>
+<div id="heading"><small>STOLEN LANDS</small><h1>The Greenbelt</h1><span id="stats"></span></div>
+<div id="north">N<svg width="48" height="64" viewBox="-24 -32 48 64"><circle r="17" fill="none" stroke="currentColor"/><path fill="currentColor" d="M0 -32L6 -5L24 0L5 5L0 32L-5 5L-24 0L-6 -5Z"/><path d="M0 -28V0L-5 -4M0 27V0L5 4" fill="#112d30"/></svg></div>
+<div id="tools"><button id="plus" title="Zoom in">+</button><button id="minus" title="Zoom out">−</button><button id="fit" title="Fit all locations">⛶</button><button id="locate" title="Find party">◎</button></div>
+<div id="layers"><button id="toggle" aria-expanded="false">☷ &nbsp; Layers</button><div hidden id="options"></div></div>
+<div id="legend"><span>◆ Party</span><span>✓ Surveyed</span><span>○ Visited</span><span>◇ Passed through</span></div>
+</section>
+<aside>
+<div id="search"><input id="query" aria-label="Search places, people and notes" placeholder="Search places, people, notes…" autocomplete="off"><div id="results" hidden></div></div>
+<button id="party"></button>
+<article id="detail"></article>
+</aside></main>
+<main id="questView" hidden>
+<div class="ledger">
+<div class="ledgerHead"><div><small>The Second Toll</small><h1>Quest journal</h1></div>
+<input type="search" id="questQuery" aria-label="Search quests" placeholder="Search quests, people, places…"></div>
+<div id="filters" role="group" aria-label="Filter by status"></div>
+<div id="questList"></div>
+</div></main><template id="quests299">{
+  "sneeg": {"title":"Bring Falgrim Sneeg back alive","status":"Started","site":"oleg","note":"Sneeg is alive and guarded at the fort. Kesten Garess offered four masterwork weapons for his return alive. The reward remains unclaimed."},
+  "surrender": {"title":"Protect those who surrendered","status":"Started","site":"fort","note":"Finn promised protection to Jex and everyone who surrendered. Auchs and Dovan are bound. Custody and departure still need settling."},
+  "nugrah": {"title":"Speak for Nugrah","status":"Started","site":"fort","note":"Finn promised to speak on Nugrah’s behalf before a magistrate. Nugrah declined to surrender voluntarily. His custody is undecided."},
+  "dain": {"title":"Bring Dain’s friends home","status":"Started","site":"oleg","note":"Finn promised to try to bring Ayles Megesen and Fat Norry back. Ayles wants to speak first about the wounded guard. Finn agreed to be there and give Dain the full truth."},
+  "guard": {"title":"Trace the wounded wagon guard","status":"Started","site":"oleg","note":"Ayles admitted hurting the guard. His fate is unknown. Oleg has Finn’s inquiry for Varda Orlov in Restov. Check for a reply about the wagon marked with a red wheel and one white spoke."},
+  "carter": {"title":"Find the injured carter","status":"Started","site":"oleg","note":"Finn agreed to seek the carter whose hand Pell says he broke and to speak for Pell if tried. Lilly offered an examination. Pell is tracing the team through Rusk and plans to leave word about Poppy and her mate at the post."},
+  "amends": {"title":"Restitution at the trading post","status":"Started","site":"oleg","note":"Kressle and seven others agreed to 30 days of work for the Levetons. Her 20 gp payment did not shorten the term. Six volunteered for watch duty and Dain for the horses."},
+  "goods": {"title":"Return the Thorn River haul","status":"Started","site":"oleg","note":"Oleg identified his three crates of furs and put them back into stock. He’s holding the rest, including earrings and a music box, for owners who can describe their losses."},
+  "charter": {"title":"Map the Greenbelt","status":"Started","site":"oleg","note":"The Swordlords of Restov commissioned a survey up to 36 miles east and west and 60 miles south of the trading post. Follow the surveyed hexes on the map."},
+  "banditry": {"title":"Confront banditry in the Greenbelt","status":"Started","site":"fort","note":"The charter calls for action against banditry. The collections at Oleg’s have stopped, the Thorn River crew dispersed and the Stag Lord is dead. The wider charter remains open."},
+  "letter": {"title":"Nugrah’s letter to the druids","status":"Known","site":"fort","note":"Nugrah asked Finn to see his signed letter delivered to his former order. He still has the letter. Finn has yet to accept or decline."},
+  "six": {"title":"The six men from the hollow","status":"Known","site":"oleg","note":"Edric, Bram, Tam, Harl and Corvin planned to report at the post while Pell tracked the horses. Bram offered a silver buckle and Corvin mentioned a cache. Their arrival and the return of the goods are unconfirmed."},
+  "thief": {"title":"Who stole the eggs?","status":"Unresolved","site":"sycamore","note":"Grabbles has all six eggs back. The testimony and Tartuk’s journal never established who took them. The chief judged Tartuk for ordering sacrifices."},
+  "sunshine": {"title":"Light for Sunshine Day","status":"Recurring","site":"sycamore","note":"Keep the annual promise to bring light to Old Sycamore for Sunshine Day."},
+  "stag": {"title":"Take the Stag Lord’s fort","status":"Completed","site":"fort","note":"Kressle brought the party in as recruits. Akiros helped turn the watch and struck the killing blow against the Stag Lord. The party searched the fort and cellar."},
+  "dead": {"title":"Survive the hillside dead","status":"Completed","site":"fort","note":"The party destroyed twelve walking corpses and withdrew from the hillside. The rest of the burial ground remains unsurveyed."},
+  "pen": {"title":"Deal with the penned owlbear","status":"Completed","site":"fort","note":"Kressle and Nugrah could not calm it. Roscoe and Akiros killed it through the secured gate without injury."},
+  "messages": {"title":"Deliver Dain’s messages","status":"Completed","site":"fort","note":"Norry recognized the story about the horse and blistered heels. Ayles remembered the blue coat and three kings. Both heard that Dain stayed willingly."},
+  "hollow": {"title":"A second chance for Pell’s band","status":"Completed","site":"thorn-hills","note":"All six agreed to give up robbery and make amends. They left peacefully, with no guarantee of employment or immunity."},
+  "journal": {"title":"Read Tartuk’s journal to the chief","status":"Completed","site":"sootscale","note":"Lilly returned with the journal and translated it aloud for Chief Sootscale."},
+  "chief": {"title":"Stand beside Chief Sootscale","status":"Completed","site":"sootscale","note":"Finn testified to Tartuk’s admissions and stayed beside the chief through the sentence. The tribe offered friendship."},
+  "niv": {"title":"Remember Niv","status":"Completed","site":"sootscale","note":"Finn kept his promise to Tavi and told Rose about her brother Niv."},
+  "hunters": {"title":"Bring Vek and Tikk home safely","status":"Completed","site":"sootscale","note":"Both hunters returned safely, received the chief’s thanks and accepted 10 gp each from Finn."},
+  "idol": {"title":"Return Old Sharptooth","status":"Completed","site":"sootscale","note":"Finn fulfilled his promise to Snik. He met Chief Sootscale and handed him the ivory idol. The chief smashed it."},
+  "eggs": {"title":"Recover Grabbles’ eggs","status":"Completed","site":"sycamore","note":"With help from Vek and Tikk, the party recovered all six eggs intact. Grabbles exchanged Old Sharptooth for them."},
+  "bottles": {"title":"Kressle’s delivery","status":"Completed","site":"fort","note":"Kressle reported delivering all eight bottles to the Stag Lord and returning before sundown on Day 11. She gave the bonus to the Levetons."},
+  "ring": {"title":"Recover Svetlana’s wedding ring","status":"Completed","site":"sycamore","note":"With Finn translating, Kressle recovered the ring at Old Sycamore. She returned it to Svetlana and apologized on Day 5."},
+  "thorn": {"title":"Break up the Thorn River band","status":"Completed","site":"thorn","note":"The party bluffed Kressle and her people into surrender. One millworker headed home and eight agreed to make amends."},
+  "post": {"title":"Defend Oleg’s Trading Post","status":"Completed","site":"oleg","note":"Chester Goodquill’s paperwork ruse helped stop the collection. Happs and his men surrendered and the Levetons kept the recovered coin."}
+}
+</template></body></html>

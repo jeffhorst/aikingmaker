@@ -1,0 +1,167 @@
+{
+  "here": "fort",
+  "position": "Inside the fort",
+  "route": [
+    "oleg",
+    "radish",
+    "thorn",
+    "plains",
+    "sycamore",
+    "plains",
+    "north-plains",
+    "oleg",
+    "radish",
+    "plains",
+    "sycamore",
+    "sootscale",
+    "sycamore",
+    "plains",
+    "north-plains",
+    "oleg",
+    "radish",
+    "thorn",
+    "thorn-hills",
+    "western-hills",
+    "fort"
+  ],
+  "sites": {
+    "oleg": {
+      "q": 0,
+      "r": 0,
+      "name": "Oleg’s Trading Post",
+      "terrain": "Plains",
+      "icon": "post",
+      "surveyed": true,
+      "people": "Oleg and Svetlana Leveton • Kesten and the guards",
+      "resources": "Trading post, guesthouse and storage pen",
+      "upgrades": "Timber palisade and gate",
+      "notes": "The Levetons accepted Kressle’s restitution. Her work agreement still stands.",
+      "events": [
+        "The party confronted Happs and his men at the post.",
+        "Day 13 · Returned from Sootscale territory and reunited with Kressle."
+      ]
+    },
+    "radish": {
+      "q": -1,
+      "r": 1,
+      "name": "Moon Radish Patch",
+      "terrain": "Forest",
+      "icon": "leaf",
+      "surveyed": true,
+      "people": "Snik and three other Sootscales encountered here",
+      "resources": "Moon radishes",
+      "notes": "Snik asked for help recovering the ivory statue of Old Sharptooth.",
+      "events": [
+        "Day 7 · Lilly tended to four kobolds who had eaten too many radishes. Finn accepted one radish."
+      ]
+    },
+    "thorn": {
+      "q": -2,
+      "r": 2,
+      "name": "Thorn River Camp",
+      "terrain": "Forest",
+      "icon": "camp",
+      "surveyed": false,
+      "people": "Former camp of Kressle and her band",
+      "resources": "Thorn River",
+      "notes": "Current occupancy unconfirmed.",
+      "events": [
+        "Day 3 · The party bluffed the band into surrender. All nine were fed and released.",
+        "The approach to the fort followed Kressle’s directions through this area."
+      ]
+    },
+    "sycamore": {
+      "q": -1,
+      "r": 3,
+      "name": "Old Sycamore",
+      "terrain": "Hills",
+      "icon": "tree",
+      "surveyed": false,
+      "people": "Grabbles and the mites",
+      "notes": "Remember the annual Sunshine Day light promise.",
+      "events": [
+        "Day 4 · Kressle recovered the ring with Finn translating. Grabbles traded for the lit green glass.",
+        "Day 8 · Grabbles welcomed the party to camp between the roots."
+      ]
+    },
+    "sootscale": {
+      "q": -1,
+      "r": 4,
+      "name": "Sootscale Caverns",
+      "terrain": "Hills",
+      "icon": "mine",
+      "surveyed": true,
+      "people": "Chief Sootscale, Rikk, Snik and their tribe",
+      "resources": "Oaktop Silver Mine • Reserves and mining rights unknown",
+      "notes": "Friendly relations. No formal treaty. The egg theft remains unresolved.",
+      "events": [
+        "Chief Sootscale put Tartuk to death for ordering sacrifices.",
+        "Day 11 · Completed the survey of the hills north of the Shrike River."
+      ]
+    },
+    "fort": {
+      "q": -3,
+      "r": 5,
+      "name": "Stag Lord’s Fort",
+      "terrain": "Hills",
+      "icon": "fort",
+      "surveyed": false,
+      "people": "Merry, Akiros, Nugrah and Kressle are among those encountered here.",
+      "upgrades": "Existing palisade, watch posts and cellar",
+      "notes": "Departure, letter delivery and custody decisions remain open.",
+      "events": [
+        "Days 14–17 · Kressle’s route covered about 60 miles. Six miles of plains, 24 of forest, 24 in the hills and about six into this hex.",
+        "Day 17 · The Stag Lord fell. The party searched the fort and destroyed twelve walking corpses on the slopes.",
+        "The party reached level 4 before departure."
+      ]
+    },
+    "north-plains": {
+      "q": 0,
+      "r": 1,
+      "name": "Plains south of the post",
+      "terrain": "Plains",
+      "icon": "passage",
+      "surveyed": false,
+      "notes": "Passed through without a full survey. Hex placement reconstructed from travel notes. The name describes the terrain.",
+      "events": [
+        "Days 12–13 · The party camped after six miles into the plains and rode the remaining six miles before entering the trading post hex."
+      ]
+    },
+    "plains": {
+      "q": -1,
+      "r": 2,
+      "name": "Plains north of Old Sycamore",
+      "terrain": "Plains",
+      "icon": "passage",
+      "surveyed": false,
+      "notes": "Passed through without a full survey. Hex placement reconstructed from travel notes. The name describes the terrain.",
+      "events": [
+        "Day 8 · Rode southeast from the radish forest toward Old Sycamore. The party crossed plains again on the ride home."
+      ]
+    },
+    "thorn-hills": {
+      "q": -2,
+      "r": 3,
+      "name": "Hills south of Thorn River",
+      "terrain": "Hills",
+      "icon": "passage",
+      "surveyed": false,
+      "notes": "Passed through without a full survey. Hex placement reconstructed from travel notes. The name describes the terrain.",
+      "events": [
+        "Days 15–16 · Four miles into the hills before camp. Roscoe heard voices during second watch. The next day the party rode the remaining eight miles."
+      ]
+    },
+    "western-hills": {
+      "q": -3,
+      "r": 4,
+      "name": "Western approach",
+      "terrain": "Hills",
+      "icon": "passage",
+      "surveyed": false,
+      "notes": "Passed through without a full survey. Hex placement reconstructed from travel notes. The name describes the terrain.",
+      "events": [
+        "Days 16–17 · Eight miles before camp, then four more before entering the fort hex. The western line is an estimate from Kressle’s directions."
+      ]
+    }
+  }
+}
